@@ -1,0 +1,22 @@
+@url= http://localhost:3000
+
+GET {{url}}/alumnos
+### Metodo para agregar un alumno
+POST {{url}}/alumnos
+Content-Type: application/json
+
+{
+    "nombre": "Lucas Selva",
+    "nota_1": 9,
+    "nota_2": 8,
+    "nota_3": 10
+}   
+### Metodo para modificar un alumno
+PUT {{url}}/alumnos/Lucas Selva
+Content-Type: application/json
+
+{
+    "nota_1": 6,
+    "nota_2": 7,
+    "nota_3": 8
+}
