@@ -1,0 +1,15 @@
+@url= http://localhost:3000
+
+GET {{url}}/tareas
+### Metodo para agregar una tarea
+POST {{url}}/tareas
+Content-Type: application/json
+
+{
+  "nombre": "barrer",
+  "completada": true
+}
+### Metodo para modificar una tarea
+GET {{url}}/tareas?completada=true
+### Metodo para filtrar tareas incompletas
+GET {{url}}/tareas?completada=false
